@@ -16,3 +16,21 @@
 @media(max-width:380px){.cycle-node{width:73px;min-height:28px;font-size:7px}.cycle-node>span{font-size:6px}.cycle-center{width:41%}.cycle-center>b{font-size:14px}.cycle-center>p{font-size:7px}.node-2,.node-3{left:85%}.node-5,.node-6{left:15%}}
 
 .brand{display:inline-flex;align-items:center;flex:none;white-space:nowrap}.brand img{display:block;width:86px;height:64px;object-fit:contain;object-position:center}@media(max-width:760px){.brand img{width:75px;height:56px}}
+
+.agency-services { padding-bottom: 48px; }
+.agency-services p, .agency-pricing > p, .agency-card > p { color: var(--muted); line-height: 1.65; }
+.agency-pricing { padding-bottom: clamp(60px, 10vw, 130px); }
+.agency-pricing h2 { font-size: clamp(30px, 4vw, 48px); font-weight: 500; letter-spacing: -.045em; margin: 0 0 12px; }
+.agency-pricing > p { max-width: 64ch; }
+.agency-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; margin: 28px 0 22px; }
+.agency-card { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(20px, 3vw, 35px); background: var(--white); border: 1px solid var(--line); }
+.agency-card > svg { color: var(--accent); }
+.agency-card h3 { font-size: 24px; font-weight: 500; margin: 16px 0 0; }
+.agency-card .agency-price { color: var(--ink); margin: 10px 0; }
+.agency-price strong { font-size: 27px; }
+.agency-card ul { list-style: none; padding: 0; margin: 12px 0 24px; display: grid; gap: 10px; font-size: 14px; }
+.agency-card li { display: flex; align-items: baseline; gap: 8px; }
+.agency-card li svg { flex: none; color: var(--accent); }
+.agency-card .button { margin-top: auto; }
+.contact-form fieldset { border: 0; padding: 0; margin: 0; min-inline-size: 0; display: grid; gap: 20px; }
+.contact-form button:disabled { opacity: .65; cursor: default; transform: none; }

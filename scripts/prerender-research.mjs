@@ -18,7 +18,10 @@ const compiledApp = buildSync({
   write: false,
   external: ['react', 'react-dom', 'react-router-dom', 'lucide-react'],
   loader: { '.css': 'empty' },
-  define: { 'import.meta.env.BASE_URL': JSON.stringify(siteBase) },
+  define: {
+    'import.meta.env.BASE_URL': JSON.stringify(siteBase),
+    'import.meta.env.VITE_CONTACT_ENDPOINT': 'undefined',
+  },
 });
 
 const appModule = new Module(resolve('__research-prerender.cjs'));

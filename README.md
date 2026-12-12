@@ -17,7 +17,8 @@ The `main` branch deploys to GitHub Pages at `https://smyler7.github.io/sixfolds
 ## Before launch
 
 - Product pages describe concepts in development. Confirm availability and capabilities before changing status copy.
-- The contact form is intentionally not connected. It validates inputs in the browser and clearly states that nothing was sent. Configure a verified backend endpoint, server-side validation and spam protection before accepting enquiries.
+- The contact page sends enquiries to the configured Sixfolds Lab Formspree form. To override the public endpoint, set VITE_CONTACT_ENDPOINT in .env.local for local development or in the repository Actions variables for GitHub Pages.
+- Review the indicative USD agency prices in src/Agency.tsx before publishing.
 - Company location, public email, social profiles, team facts, publication dates, testimonials and credentials were not supplied and are not invented.
 - The site uses client-side routing. Add prerendering or SSR for production SEO if server or build infrastructure is available.
 - Set `SITE_URL` to the verified HTTPS production origin and run `npm run sitemap` to generate `public/sitemap.xml`. Do not publish a sitemap until the domain is confirmed.
